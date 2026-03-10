@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>نموذج الحجز</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body class="booking">
+    <header>
+    <nav>
+        <a href="index.html">الصفحة الرئيسية</a>
+        <a href="contect.html">اتصل بنا</a>
+        <a href="backages.html">بكجات</a>
+        <a href="booking.html">الحجز</a>
+    </nav>
+    </header>
+
+    <h1>🛎️ نموذج حجز فندق Loving Homes</h1>
+
+    <form onsubmit="confirmBooking(event)">
+        <label>الاسم:</label>
+        <input type="text" placeholder="ادخل اسم الكلب" required><br><br>
+
+        <label>كلمة المرور:</label>
+        <input type="password" placeholder="كلمة المرور" required><br><br>
+
+        <label>تاريخ الحجز:</label>
+        <input type="date" required><br><br>
+
+        <label>البريد الإلكتروني:</label>
+        <input type="email" placeholder="......@gmail.com" required><br><br>
+
+        <label>جنس الكلب:</label><br>
+        <input type="radio" name="gender" value="ذكر"> ذكر
+        <input type="radio" name="gender" value="أنثى"> أنثى<br><br>
+
+
+        <button type="submit">تأكيد الحجز ✅</button>
+    </form>
+
+    <br>
+
+    <button onclick="toggleDarkMode()">🌙 تبديل الوضع الليلي</button>
+    <button onclick="goHome()">🏠 العودة للصفحة الرئيسية</button>
+
+</body>
+</html>
